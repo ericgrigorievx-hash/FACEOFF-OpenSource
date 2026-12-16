@@ -1,0 +1,3268 @@
+{
+  "cards": [
+    {
+      "id": "default:NHL_BOSTON_10_PETERKA",
+      "last_name": "PETERKA",
+      "position": "LW",
+      "base_ovr": 70,
+      "stats": {
+        "SKT": 73,
+        "SHT": 76,
+        "PAS": 71,
+        "HND": 73,
+        "DEF": 67,
+        "PHY": 71
+      },
+      "club": "BOSTON",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_BOSTON_28_LINDHOLM",
+      "last_name": "LINDHOLM",
+      "position": "C",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 68,
+        "SHT": 70,
+        "PAS": 76,
+        "HND": 75,
+        "DEF": 69,
+        "PHY": 67
+      },
+      "club": "BOSTON",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_BOSTON_88_PASTRNAK",
+      "last_name": "PASTRNAK",
+      "position": "RW",
+      "base_ovr": 74,
+      "stats": {
+        "SKT": 74,
+        "SHT": 76,
+        "PAS": 77,
+        "HND": 78,
+        "DEF": 71,
+        "PHY": 73
+      },
+      "club": "BOSTON",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_BOSTON_27_LINDHOLM",
+      "last_name": "LINDHOLM",
+      "position": "LD",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 69,
+        "SHT": 64,
+        "PAS": 72,
+        "HND": 70,
+        "DEF": 74,
+        "PHY": 71
+      },
+      "club": "BOSTON",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_BOSTON_17_BORGEN",
+      "last_name": "BORGEN",
+      "position": "RD",
+      "base_ovr": 67,
+      "stats": {
+        "SKT": 67,
+        "SHT": 68,
+        "PAS": 65,
+        "HND": 68,
+        "DEF": 73,
+        "PHY": 73
+      },
+      "club": "BOSTON",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_BOSTON_30_DIPIETRO",
+      "last_name": "DIPIETRO",
+      "position": "G",
+      "base_ovr": 66,
+      "stats": {
+        "SKT": 64,
+        "SHT": 56,
+        "PAS": 60,
+        "HND": 55,
+        "DEF": 73,
+        "PHY": 69
+      },
+      "club": "BOSTON",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_BUFFALO_9_NORRIS",
+      "last_name": "NORRIS",
+      "position": "LW",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 71,
+        "SHT": 73,
+        "PAS": 67,
+        "HND": 69,
+        "DEF": 62,
+        "PHY": 71
+      },
+      "club": "BUFFALO",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_BUFFALO_72_THOMPSON",
+      "last_name": "THOMPSON",
+      "position": "C",
+      "base_ovr": 72,
+      "stats": {
+        "SKT": 74,
+        "SHT": 71,
+        "PAS": 73,
+        "HND": 78,
+        "DEF": 72,
+        "PHY": 69
+      },
+      "club": "BUFFALO",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_BUFFALO_91_DOAN",
+      "last_name": "DOAN",
+      "position": "RW",
+      "base_ovr": 68,
+      "stats": {
+        "SKT": 74,
+        "SHT": 70,
+        "PAS": 66,
+        "HND": 69,
+        "DEF": 64,
+        "PHY": 68
+      },
+      "club": "BUFFALO",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_BUFFALO_26_DAHLIN",
+      "last_name": "DAHLIN",
+      "position": "LD",
+      "base_ovr": 73,
+      "stats": {
+        "SKT": 74,
+        "SHT": 68,
+        "PAS": 72,
+        "HND": 72,
+        "DEF": 76,
+        "PHY": 76
+      },
+      "club": "BUFFALO",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_BUFFALO_23_SAMUELSSON",
+      "last_name": "SAMUELSSON",
+      "position": "RD",
+      "base_ovr": 68,
+      "stats": {
+        "SKT": 67,
+        "SHT": 64,
+        "PAS": 71,
+        "HND": 64,
+        "DEF": 75,
+        "PHY": 73
+      },
+      "club": "BUFFALO",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_BUFFALO_1_LUUKKONEN",
+      "last_name": "LUUKKONEN",
+      "position": "G",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 67,
+        "SHT": 58,
+        "PAS": 62,
+        "HND": 62,
+        "DEF": 80,
+        "PHY": 72
+      },
+      "club": "BUFFALO",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_DETROIT_93_DEBRINCAT",
+      "last_name": "DEBRINCAT",
+      "position": "LW",
+      "base_ovr": 71,
+      "stats": {
+        "SKT": 73,
+        "SHT": 75,
+        "PAS": 71,
+        "HND": 71,
+        "DEF": 68,
+        "PHY": 70
+      },
+      "club": "DETROIT",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_DETROIT_18_COPP",
+      "last_name": "COPP",
+      "position": "C",
+      "base_ovr": 67,
+      "stats": {
+        "SKT": 66,
+        "SHT": 66,
+        "PAS": 70,
+        "HND": 71,
+        "DEF": 67,
+        "PHY": 66
+      },
+      "club": "DETROIT",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_DETROIT_23_RAYMOND",
+      "last_name": "RAYMOND",
+      "position": "RW",
+      "base_ovr": 72,
+      "stats": {
+        "SKT": 74,
+        "SHT": 74,
+        "PAS": 72,
+        "HND": 73,
+        "DEF": 65,
+        "PHY": 71
+      },
+      "club": "DETROIT",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_DETROIT_20_JOHANSSON",
+      "last_name": "JOHANSSON",
+      "position": "LD",
+      "base_ovr": 66,
+      "stats": {
+        "SKT": 65,
+        "SHT": 65,
+        "PAS": 65,
+        "HND": 61,
+        "DEF": 69,
+        "PHY": 70
+      },
+      "club": "DETROIT",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_DETROIT_53_SEIDER",
+      "last_name": "SEIDER",
+      "position": "RD",
+      "base_ovr": 72,
+      "stats": {
+        "SKT": 69,
+        "SHT": 68,
+        "PAS": 70,
+        "HND": 69,
+        "DEF": 74,
+        "PHY": 78
+      },
+      "club": "DETROIT",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_DETROIT_36_GIBSON",
+      "last_name": "GIBSON",
+      "position": "G",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 66,
+        "SHT": 58,
+        "PAS": 63,
+        "HND": 60,
+        "DEF": 79,
+        "PHY": 68
+      },
+      "club": "DETROIT",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_FLORIDA_8_TKACHUK",
+      "last_name": "TKACHUK",
+      "position": "LW",
+      "base_ovr": 73,
+      "stats": {
+        "SKT": 76,
+        "SHT": 76,
+        "PAS": 73,
+        "HND": 74,
+        "DEF": 66,
+        "PHY": 73
+      },
+      "club": "FLORIDA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_FLORIDA_16_BARKOV",
+      "last_name": "BARKOV",
+      "position": "C",
+      "base_ovr": 74,
+      "stats": {
+        "SKT": 78,
+        "SHT": 75,
+        "PAS": 79,
+        "HND": 79,
+        "DEF": 73,
+        "PHY": 74
+      },
+      "club": "FLORIDA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_FLORIDA_13_REINHART",
+      "last_name": "REINHART",
+      "position": "RW",
+      "base_ovr": 73,
+      "stats": {
+        "SKT": 76,
+        "SHT": 74,
+        "PAS": 76,
+        "HND": 74,
+        "DEF": 68,
+        "PHY": 73
+      },
+      "club": "FLORIDA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_FLORIDA_42_FORSLING",
+      "last_name": "FORSLING",
+      "position": "LD",
+      "base_ovr": 71,
+      "stats": {
+        "SKT": 72,
+        "SHT": 71,
+        "PAS": 73,
+        "HND": 70,
+        "DEF": 77,
+        "PHY": 75
+      },
+      "club": "FLORIDA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_FLORIDA_5_EKBLAD",
+      "last_name": "EKBLAD",
+      "position": "RD",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 71,
+        "SHT": 69,
+        "PAS": 70,
+        "HND": 64,
+        "DEF": 77,
+        "PHY": 75
+      },
+      "club": "FLORIDA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_FLORIDA_40_SCHMID",
+      "last_name": "SCHMID",
+      "position": "G",
+      "base_ovr": 66,
+      "stats": {
+        "SKT": 59,
+        "SHT": 51,
+        "PAS": 61,
+        "HND": 58,
+        "DEF": 75,
+        "PHY": 64
+      },
+      "club": "FLORIDA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_MONTREAL_22_KREIDER",
+      "last_name": "KREIDER",
+      "position": "LW",
+      "base_ovr": 68,
+      "stats": {
+        "SKT": 71,
+        "SHT": 71,
+        "PAS": 66,
+        "HND": 73,
+        "DEF": 63,
+        "PHY": 67
+      },
+      "club": "MONTREAL",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_MONTREAL_14_SUZUKI",
+      "last_name": "SUZUKI",
+      "position": "C",
+      "base_ovr": 72,
+      "stats": {
+        "SKT": 72,
+        "SHT": 72,
+        "PAS": 78,
+        "HND": 73,
+        "DEF": 70,
+        "PHY": 71
+      },
+      "club": "MONTREAL",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_MONTREAL_13_CAUFIELD",
+      "last_name": "CAUFIELD",
+      "position": "RW",
+      "base_ovr": 72,
+      "stats": {
+        "SKT": 72,
+        "SHT": 79,
+        "PAS": 73,
+        "HND": 77,
+        "DEF": 70,
+        "PHY": 70
+      },
+      "club": "MONTREAL",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_MONTREAL_8_MATHESON",
+      "last_name": "MATHESON",
+      "position": "LD",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 70,
+        "SHT": 69,
+        "PAS": 67,
+        "HND": 66,
+        "DEF": 71,
+        "PHY": 73
+      },
+      "club": "MONTREAL",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_MONTREAL_53_DOBSON",
+      "last_name": "DOBSON",
+      "position": "RD",
+      "base_ovr": 71,
+      "stats": {
+        "SKT": 72,
+        "SHT": 71,
+        "PAS": 70,
+        "HND": 69,
+        "DEF": 79,
+        "PHY": 77
+      },
+      "club": "MONTREAL",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_MONTREAL_75_DOBES",
+      "last_name": "DOBES",
+      "position": "G",
+      "base_ovr": 68,
+      "stats": {
+        "SKT": 66,
+        "SHT": 56,
+        "PAS": 59,
+        "HND": 58,
+        "DEF": 74,
+        "PHY": 65
+      },
+      "club": "MONTREAL",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_OTTAWA_37_FOEGELE",
+      "last_name": "FOEGELE",
+      "position": "LW",
+      "base_ovr": 66,
+      "stats": {
+        "SKT": 69,
+        "SHT": 69,
+        "PAS": 65,
+        "HND": 65,
+        "DEF": 59,
+        "PHY": 68
+      },
+      "club": "OTTAWA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_OTTAWA_18_STUTZLE",
+      "last_name": "STUTZLE",
+      "position": "C",
+      "base_ovr": 73,
+      "stats": {
+        "SKT": 77,
+        "SHT": 73,
+        "PAS": 76,
+        "HND": 79,
+        "DEF": 69,
+        "PHY": 70
+      },
+      "club": "OTTAWA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_OTTAWA_19_BATHERSON",
+      "last_name": "BATHERSON",
+      "position": "RW",
+      "base_ovr": 70,
+      "stats": {
+        "SKT": 73,
+        "SHT": 77,
+        "PAS": 72,
+        "HND": 69,
+        "DEF": 69,
+        "PHY": 66
+      },
+      "club": "OTTAWA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_OTTAWA_85_SANDERSON",
+      "last_name": "SANDERSON",
+      "position": "LD",
+      "base_ovr": 73,
+      "stats": {
+        "SKT": 74,
+        "SHT": 72,
+        "PAS": 74,
+        "HND": 68,
+        "DEF": 75,
+        "PHY": 74
+      },
+      "club": "OTTAWA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_OTTAWA_33_MATINPALO",
+      "last_name": "MATINPALO",
+      "position": "RD",
+      "base_ovr": 65,
+      "stats": {
+        "SKT": 67,
+        "SHT": 63,
+        "PAS": 68,
+        "HND": 61,
+        "DEF": 70,
+        "PHY": 68
+      },
+      "club": "OTTAWA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_OTTAWA_35_ULLMARK",
+      "last_name": "ULLMARK",
+      "position": "G",
+      "base_ovr": 70,
+      "stats": {
+        "SKT": 66,
+        "SHT": 61,
+        "PAS": 61,
+        "HND": 65,
+        "DEF": 78,
+        "PHY": 68
+      },
+      "club": "OTTAWA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_TAMPA_BAY_95_MIKHEYEV",
+      "last_name": "MIKHEYEV",
+      "position": "LW",
+      "base_ovr": 66,
+      "stats": {
+        "SKT": 67,
+        "SHT": 69,
+        "PAS": 64,
+        "HND": 65,
+        "DEF": 61,
+        "PHY": 68
+      },
+      "club": "TAMPA BAY",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_TAMPA_BAY_21_POINT",
+      "last_name": "POINT",
+      "position": "C",
+      "base_ovr": 73,
+      "stats": {
+        "SKT": 74,
+        "SHT": 77,
+        "PAS": 80,
+        "HND": 73,
+        "DEF": 73,
+        "PHY": 72
+      },
+      "club": "TAMPA BAY",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_TAMPA_BAY_86_KUCHEROV",
+      "last_name": "KUCHEROV",
+      "position": "RW",
+      "base_ovr": 75,
+      "stats": {
+        "SKT": 78,
+        "SHT": 76,
+        "PAS": 77,
+        "HND": 74,
+        "DEF": 71,
+        "PHY": 74
+      },
+      "club": "TAMPA BAY",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_TAMPA_BAY_90_MOSER",
+      "last_name": "MOSER",
+      "position": "LD",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 66,
+        "SHT": 63,
+        "PAS": 72,
+        "HND": 69,
+        "DEF": 77,
+        "PHY": 69
+      },
+      "club": "TAMPA BAY",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_TAMPA_BAY_74_CARLSON",
+      "last_name": "CARLSON",
+      "position": "RD",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 68,
+        "SHT": 67,
+        "PAS": 68,
+        "HND": 67,
+        "DEF": 76,
+        "PHY": 74
+      },
+      "club": "TAMPA BAY",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_TAMPA_BAY_88_VASILEVSKIY",
+      "last_name": "VASILEVSKIY",
+      "position": "G",
+      "base_ovr": 74,
+      "stats": {
+        "SKT": 71,
+        "SHT": 63,
+        "PAS": 65,
+        "HND": 68,
+        "DEF": 79,
+        "PHY": 73
+      },
+      "club": "TAMPA BAY",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_TORONTO_None_MARCHENKO",
+      "last_name": "MARCHENKO",
+      "position": "LW",
+      "base_ovr": 71,
+      "stats": {
+        "SKT": 76,
+        "SHT": 77,
+        "PAS": 72,
+        "HND": 75,
+        "DEF": 64,
+        "PHY": 69
+      },
+      "club": "TORONTO",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_TORONTO_34_MATTHEWS",
+      "last_name": "MATTHEWS",
+      "position": "C",
+      "base_ovr": 74,
+      "stats": {
+        "SKT": 73,
+        "SHT": 72,
+        "PAS": 75,
+        "HND": 74,
+        "DEF": 72,
+        "PHY": 74
+      },
+      "club": "TORONTO",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_TORONTO_96_ROSLOVIC",
+      "last_name": "ROSLOVIC",
+      "position": "RW",
+      "base_ovr": 67,
+      "stats": {
+        "SKT": 71,
+        "SHT": 74,
+        "PAS": 70,
+        "HND": 69,
+        "DEF": 63,
+        "PHY": 69
+      },
+      "club": "TORONTO",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_TORONTO_44_RIELLY",
+      "last_name": "RIELLY",
+      "position": "LD",
+      "base_ovr": 70,
+      "stats": {
+        "SKT": 72,
+        "SHT": 68,
+        "PAS": 72,
+        "HND": 71,
+        "DEF": 76,
+        "PHY": 76
+      },
+      "club": "TORONTO",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_TORONTO_43_RADDYSH",
+      "last_name": "RADDYSH",
+      "position": "RD",
+      "base_ovr": 68,
+      "stats": {
+        "SKT": 66,
+        "SHT": 67,
+        "PAS": 68,
+        "HND": 64,
+        "DEF": 70,
+        "PHY": 71
+      },
+      "club": "TORONTO",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_TORONTO_72_BOBROVSKY",
+      "last_name": "BOBROVSKY",
+      "position": "G",
+      "base_ovr": 70,
+      "stats": {
+        "SKT": 68,
+        "SHT": 59,
+        "PAS": 63,
+        "HND": 65,
+        "DEF": 80,
+        "PHY": 69
+      },
+      "club": "TORONTO",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_CAROLINA_27_EHLERS",
+      "last_name": "EHLERS",
+      "position": "LW",
+      "base_ovr": 71,
+      "stats": {
+        "SKT": 72,
+        "SHT": 77,
+        "PAS": 72,
+        "HND": 72,
+        "DEF": 69,
+        "PHY": 68
+      },
+      "club": "CAROLINA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_CAROLINA_22_STANKOVEN",
+      "last_name": "STANKOVEN",
+      "position": "C",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 67,
+        "SHT": 72,
+        "PAS": 75,
+        "HND": 70,
+        "DEF": 68,
+        "PHY": 66
+      },
+      "club": "CAROLINA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_CAROLINA_37_SVECHNIKOV",
+      "last_name": "SVECHNIKOV",
+      "position": "RW",
+      "base_ovr": 71,
+      "stats": {
+        "SKT": 74,
+        "SHT": 76,
+        "PAS": 72,
+        "HND": 70,
+        "DEF": 70,
+        "PHY": 73
+      },
+      "club": "CAROLINA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_CAROLINA_74_SLAVIN",
+      "last_name": "SLAVIN",
+      "position": "LD",
+      "base_ovr": 71,
+      "stats": {
+        "SKT": 67,
+        "SHT": 65,
+        "PAS": 69,
+        "HND": 68,
+        "DEF": 78,
+        "PHY": 72
+      },
+      "club": "CAROLINA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_CAROLINA_5_CHATFIELD",
+      "last_name": "CHATFIELD",
+      "position": "RD",
+      "base_ovr": 67,
+      "stats": {
+        "SKT": 69,
+        "SHT": 64,
+        "PAS": 65,
+        "HND": 68,
+        "DEF": 75,
+        "PHY": 67
+      },
+      "club": "CAROLINA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_CAROLINA_52_KOCHETKOV",
+      "last_name": "KOCHETKOV",
+      "position": "G",
+      "base_ovr": 68,
+      "stats": {
+        "SKT": 66,
+        "SHT": 57,
+        "PAS": 62,
+        "HND": 61,
+        "DEF": 76,
+        "PHY": 69
+      },
+      "club": "CAROLINA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_COLUMBUS_89_KNIES",
+      "last_name": "KNIES",
+      "position": "LW",
+      "base_ovr": 70,
+      "stats": {
+        "SKT": 74,
+        "SHT": 74,
+        "PAS": 72,
+        "HND": 72,
+        "DEF": 64,
+        "PHY": 69
+      },
+      "club": "COLUMBUS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_COLUMBUS_19_FANTILLI",
+      "last_name": "FANTILLI",
+      "position": "C",
+      "base_ovr": 71,
+      "stats": {
+        "SKT": 70,
+        "SHT": 74,
+        "PAS": 75,
+        "HND": 74,
+        "DEF": 69,
+        "PHY": 69
+      },
+      "club": "COLUMBUS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_COLUMBUS_91_JOHNSON",
+      "last_name": "JOHNSON",
+      "position": "RW",
+      "base_ovr": 68,
+      "stats": {
+        "SKT": 74,
+        "SHT": 74,
+        "PAS": 69,
+        "HND": 71,
+        "DEF": 62,
+        "PHY": 67
+      },
+      "club": "COLUMBUS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_COLUMBUS_8_WERENSKI",
+      "last_name": "WERENSKI",
+      "position": "LD",
+      "base_ovr": 74,
+      "stats": {
+        "SKT": 70,
+        "SHT": 73,
+        "PAS": 75,
+        "HND": 70,
+        "DEF": 78,
+        "PHY": 80
+      },
+      "club": "COLUMBUS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_COLUMBUS_5_MATEYCHUK",
+      "last_name": "MATEYCHUK",
+      "position": "RD",
+      "base_ovr": 67,
+      "stats": {
+        "SKT": 69,
+        "SHT": 62,
+        "PAS": 67,
+        "HND": 62,
+        "DEF": 75,
+        "PHY": 68
+      },
+      "club": "COLUMBUS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_COLUMBUS_73_GREAVES",
+      "last_name": "GREAVES",
+      "position": "G",
+      "base_ovr": 68,
+      "stats": {
+        "SKT": 61,
+        "SHT": 57,
+        "PAS": 59,
+        "HND": 59,
+        "DEF": 73,
+        "PHY": 68
+      },
+      "club": "COLUMBUS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_NEW_JERSEY_39_MANTHA",
+      "last_name": "MANTHA",
+      "position": "LW",
+      "base_ovr": 67,
+      "stats": {
+        "SKT": 70,
+        "SHT": 68,
+        "PAS": 65,
+        "HND": 70,
+        "DEF": 66,
+        "PHY": 64
+      },
+      "club": "NEW JERSEY",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_NEW_JERSEY_86_HUGHES",
+      "last_name": "HUGHES",
+      "position": "C",
+      "base_ovr": 74,
+      "stats": {
+        "SKT": 72,
+        "SHT": 74,
+        "PAS": 80,
+        "HND": 78,
+        "DEF": 71,
+        "PHY": 72
+      },
+      "club": "NEW JERSEY",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_NEW_JERSEY_63_BRATT",
+      "last_name": "BRATT",
+      "position": "RW",
+      "base_ovr": 72,
+      "stats": {
+        "SKT": 73,
+        "SHT": 76,
+        "PAS": 72,
+        "HND": 77,
+        "DEF": 65,
+        "PHY": 70
+      },
+      "club": "NEW JERSEY",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_NEW_JERSEY_43_HUGHES",
+      "last_name": "HUGHES",
+      "position": "LD",
+      "base_ovr": 71,
+      "stats": {
+        "SKT": 71,
+        "SHT": 69,
+        "PAS": 73,
+        "HND": 67,
+        "DEF": 78,
+        "PHY": 71
+      },
+      "club": "NEW JERSEY",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_NEW_JERSEY_22_PESCE",
+      "last_name": "PESCE",
+      "position": "RD",
+      "base_ovr": 68,
+      "stats": {
+        "SKT": 67,
+        "SHT": 64,
+        "PAS": 68,
+        "HND": 65,
+        "DEF": 70,
+        "PHY": 68
+      },
+      "club": "NEW JERSEY",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_NEW_JERSEY_34_ALLEN",
+      "last_name": "ALLEN",
+      "position": "G",
+      "base_ovr": 67,
+      "stats": {
+        "SKT": 65,
+        "SHT": 54,
+        "PAS": 58,
+        "HND": 61,
+        "DEF": 78,
+        "PHY": 66
+      },
+      "club": "NEW JERSEY",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_NY_ISLANDERS_51_HEINEMAN",
+      "last_name": "HEINEMAN",
+      "position": "LW",
+      "base_ovr": 66,
+      "stats": {
+        "SKT": 68,
+        "SHT": 69,
+        "PAS": 63,
+        "HND": 66,
+        "DEF": 64,
+        "PHY": 67
+      },
+      "club": "NY ISLANDERS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_NY_ISLANDERS_14_HORVAT",
+      "last_name": "HORVAT",
+      "position": "C",
+      "base_ovr": 70,
+      "stats": {
+        "SKT": 73,
+        "SHT": 69,
+        "PAS": 71,
+        "HND": 74,
+        "DEF": 71,
+        "PHY": 69
+      },
+      "club": "NY ISLANDERS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_NY_ISLANDERS_21_PALMIERI",
+      "last_name": "PALMIERI",
+      "position": "RW",
+      "base_ovr": 67,
+      "stats": {
+        "SKT": 71,
+        "SHT": 73,
+        "PAS": 69,
+        "HND": 70,
+        "DEF": 61,
+        "PHY": 68
+      },
+      "club": "NY ISLANDERS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_NY_ISLANDERS_3_PELECH",
+      "last_name": "PELECH",
+      "position": "LD",
+      "base_ovr": 68,
+      "stats": {
+        "SKT": 68,
+        "SHT": 67,
+        "PAS": 66,
+        "HND": 64,
+        "DEF": 72,
+        "PHY": 73
+      },
+      "club": "NY ISLANDERS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_NY_ISLANDERS_48_SCHAEFER",
+      "last_name": "SCHAEFER",
+      "position": "RD",
+      "base_ovr": 72,
+      "stats": {
+        "SKT": 69,
+        "SHT": 70,
+        "PAS": 70,
+        "HND": 73,
+        "DEF": 79,
+        "PHY": 76
+      },
+      "club": "NY ISLANDERS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_NY_ISLANDERS_30_SOROKIN",
+      "last_name": "SOROKIN",
+      "position": "G",
+      "base_ovr": 74,
+      "stats": {
+        "SKT": 67,
+        "SHT": 65,
+        "PAS": 66,
+        "HND": 68,
+        "DEF": 82,
+        "PHY": 71
+      },
+      "club": "NY ISLANDERS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_NY_RANGERS_94_PERREAULT",
+      "last_name": "PERREAULT",
+      "position": "LW",
+      "base_ovr": 67,
+      "stats": {
+        "SKT": 68,
+        "SHT": 73,
+        "PAS": 65,
+        "HND": 66,
+        "DEF": 60,
+        "PHY": 67
+      },
+      "club": "NY RANGERS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_NY_RANGERS_93_ZIBANEJAD",
+      "last_name": "ZIBANEJAD",
+      "position": "C",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 73,
+        "SHT": 70,
+        "PAS": 70,
+        "HND": 70,
+        "DEF": 65,
+        "PHY": 66
+      },
+      "club": "NY RANGERS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_NY_RANGERS_13_LAFRENIERE",
+      "last_name": "LAFRENIERE",
+      "position": "RW",
+      "base_ovr": 70,
+      "stats": {
+        "SKT": 70,
+        "SHT": 74,
+        "PAS": 68,
+        "HND": 72,
+        "DEF": 64,
+        "PHY": 69
+      },
+      "club": "NY RANGERS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_NY_RANGERS_44_GAVRIKOV",
+      "last_name": "GAVRIKOV",
+      "position": "LD",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 66,
+        "SHT": 68,
+        "PAS": 70,
+        "HND": 65,
+        "DEF": 75,
+        "PHY": 72
+      },
+      "club": "NY RANGERS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_NY_RANGERS_23_FOX",
+      "last_name": "FOX",
+      "position": "RD",
+      "base_ovr": 73,
+      "stats": {
+        "SKT": 74,
+        "SHT": 72,
+        "PAS": 75,
+        "HND": 73,
+        "DEF": 77,
+        "PHY": 77
+      },
+      "club": "NY RANGERS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_NY_RANGERS_31_SHESTERKIN",
+      "last_name": "SHESTERKIN",
+      "position": "G",
+      "base_ovr": 75,
+      "stats": {
+        "SKT": 71,
+        "SHT": 62,
+        "PAS": 72,
+        "HND": 66,
+        "DEF": 85,
+        "PHY": 75
+      },
+      "club": "NY RANGERS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_PHILADELPHIA_11_KONECNY",
+      "last_name": "KONECNY",
+      "position": "LW",
+      "base_ovr": 71,
+      "stats": {
+        "SKT": 76,
+        "SHT": 75,
+        "PAS": 68,
+        "HND": 76,
+        "DEF": 65,
+        "PHY": 69
+      },
+      "club": "PHILADELPHIA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_PHILADELPHIA_22_DVORAK",
+      "last_name": "DVORAK",
+      "position": "C",
+      "base_ovr": 66,
+      "stats": {
+        "SKT": 68,
+        "SHT": 66,
+        "PAS": 72,
+        "HND": 70,
+        "DEF": 66,
+        "PHY": 60
+      },
+      "club": "PHILADELPHIA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_PHILADELPHIA_94_MARTONE",
+      "last_name": "MARTONE",
+      "position": "RW",
+      "base_ovr": 67,
+      "stats": {
+        "SKT": 69,
+        "SHT": 71,
+        "PAS": 68,
+        "HND": 70,
+        "DEF": 62,
+        "PHY": 65
+      },
+      "club": "PHILADELPHIA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_PHILADELPHIA_6_SANHEIM",
+      "last_name": "SANHEIM",
+      "position": "LD",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 71,
+        "SHT": 69,
+        "PAS": 70,
+        "HND": 68,
+        "DEF": 74,
+        "PHY": 72
+      },
+      "club": "PHILADELPHIA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_PHILADELPHIA_55_RISTOLAINEN",
+      "last_name": "RISTOLAINEN",
+      "position": "RD",
+      "base_ovr": 67,
+      "stats": {
+        "SKT": 66,
+        "SHT": 66,
+        "PAS": 71,
+        "HND": 62,
+        "DEF": 69,
+        "PHY": 71
+      },
+      "club": "PHILADELPHIA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_PHILADELPHIA_53_WOLL",
+      "last_name": "WOLL",
+      "position": "G",
+      "base_ovr": 68,
+      "stats": {
+        "SKT": 63,
+        "SHT": 56,
+        "PAS": 59,
+        "HND": 63,
+        "DEF": 73,
+        "PHY": 71
+      },
+      "club": "PHILADELPHIA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_PITTSBURGH_14_ROBERTSON",
+      "last_name": "ROBERTSON",
+      "position": "LW",
+      "base_ovr": 66,
+      "stats": {
+        "SKT": 69,
+        "SHT": 71,
+        "PAS": 69,
+        "HND": 67,
+        "DEF": 61,
+        "PHY": 65
+      },
+      "club": "PITTSBURGH",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_PITTSBURGH_87_CROSBY",
+      "last_name": "CROSBY",
+      "position": "C",
+      "base_ovr": 73,
+      "stats": {
+        "SKT": 73,
+        "SHT": 75,
+        "PAS": 77,
+        "HND": 75,
+        "DEF": 73,
+        "PHY": 73
+      },
+      "club": "PITTSBURGH",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_PITTSBURGH_67_RAKELL",
+      "last_name": "RAKELL",
+      "position": "RW",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 70,
+        "SHT": 74,
+        "PAS": 69,
+        "HND": 74,
+        "DEF": 68,
+        "PHY": 69
+      },
+      "club": "PITTSBURGH",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_PITTSBURGH_72_CARLILE",
+      "last_name": "CARLILE",
+      "position": "LD",
+      "base_ovr": 65,
+      "stats": {
+        "SKT": 63,
+        "SHT": 63,
+        "PAS": 69,
+        "HND": 64,
+        "DEF": 69,
+        "PHY": 67
+      },
+      "club": "PITTSBURGH",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_PITTSBURGH_65_KARLSSON",
+      "last_name": "KARLSSON",
+      "position": "RD",
+      "base_ovr": 70,
+      "stats": {
+        "SKT": 69,
+        "SHT": 66,
+        "PAS": 69,
+        "HND": 65,
+        "DEF": 73,
+        "PHY": 75
+      },
+      "club": "PITTSBURGH",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_PITTSBURGH_37_SILOVS",
+      "last_name": "SILOVS",
+      "position": "G",
+      "base_ovr": 66,
+      "stats": {
+        "SKT": 64,
+        "SHT": 55,
+        "PAS": 60,
+        "HND": 61,
+        "DEF": 76,
+        "PHY": 63
+      },
+      "club": "PITTSBURGH",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_WASHINGTON_89_TUCH",
+      "last_name": "TUCH",
+      "position": "LW",
+      "base_ovr": 70,
+      "stats": {
+        "SKT": 75,
+        "SHT": 71,
+        "PAS": 70,
+        "HND": 74,
+        "DEF": 69,
+        "PHY": 68
+      },
+      "club": "WASHINGTON",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_WASHINGTON_80_DUBOIS",
+      "last_name": "DUBOIS",
+      "position": "C",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 73,
+        "SHT": 71,
+        "PAS": 70,
+        "HND": 74,
+        "DEF": 64,
+        "PHY": 69
+      },
+      "club": "WASHINGTON",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_WASHINGTON_43_WILSON",
+      "last_name": "WILSON",
+      "position": "RW",
+      "base_ovr": 71,
+      "stats": {
+        "SKT": 72,
+        "SHT": 72,
+        "PAS": 69,
+        "HND": 75,
+        "DEF": 69,
+        "PHY": 73
+      },
+      "club": "WASHINGTON",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_WASHINGTON_6_CHYCHRUN",
+      "last_name": "CHYCHRUN",
+      "position": "LD",
+      "base_ovr": 70,
+      "stats": {
+        "SKT": 71,
+        "SHT": 70,
+        "PAS": 71,
+        "HND": 66,
+        "DEF": 74,
+        "PHY": 74
+      },
+      "club": "WASHINGTON",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_WASHINGTON_3_ROY",
+      "last_name": "ROY",
+      "position": "RD",
+      "base_ovr": 67,
+      "stats": {
+        "SKT": 67,
+        "SHT": 64,
+        "PAS": 66,
+        "HND": 62,
+        "DEF": 70,
+        "PHY": 71
+      },
+      "club": "WASHINGTON",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_WASHINGTON_79_LINDGREN",
+      "last_name": "LINDGREN",
+      "position": "G",
+      "base_ovr": 67,
+      "stats": {
+        "SKT": 64,
+        "SHT": 57,
+        "PAS": 61,
+        "HND": 56,
+        "DEF": 74,
+        "PHY": 65
+      },
+      "club": "WASHINGTON",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_CHICAGO_59_BERTUZZI",
+      "last_name": "BERTUZZI",
+      "position": "LW",
+      "base_ovr": 67,
+      "stats": {
+        "SKT": 71,
+        "SHT": 69,
+        "PAS": 69,
+        "HND": 67,
+        "DEF": 65,
+        "PHY": 63
+      },
+      "club": "CHICAGO",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_CHICAGO_16_FRONDELL",
+      "last_name": "FRONDELL",
+      "position": "C",
+      "base_ovr": 66,
+      "stats": {
+        "SKT": 67,
+        "SHT": 68,
+        "PAS": 73,
+        "HND": 72,
+        "DEF": 65,
+        "PHY": 64
+      },
+      "club": "CHICAGO",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_CHICAGO_88_KANE",
+      "last_name": "KANE",
+      "position": "RW",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 71,
+        "SHT": 75,
+        "PAS": 68,
+        "HND": 70,
+        "DEF": 63,
+        "PHY": 66
+      },
+      "club": "CHICAGO",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_CHICAGO_72_VLASIC",
+      "last_name": "VLASIC",
+      "position": "LD",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 68,
+        "SHT": 65,
+        "PAS": 73,
+        "HND": 70,
+        "DEF": 76,
+        "PHY": 72
+      },
+      "club": "CHICAGO",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_CHICAGO_24_BYRAM",
+      "last_name": "BYRAM",
+      "position": "RD",
+      "base_ovr": 68,
+      "stats": {
+        "SKT": 69,
+        "SHT": 67,
+        "PAS": 66,
+        "HND": 67,
+        "DEF": 76,
+        "PHY": 70
+      },
+      "club": "CHICAGO",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_CHICAGO_30_KNIGHT",
+      "last_name": "KNIGHT",
+      "position": "G",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 65,
+        "SHT": 54,
+        "PAS": 60,
+        "HND": 59,
+        "DEF": 77,
+        "PHY": 66
+      },
+      "club": "CHICAGO",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_COLORADO_62_LEHKONEN",
+      "last_name": "LEHKONEN",
+      "position": "LW",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 72,
+        "SHT": 74,
+        "PAS": 69,
+        "HND": 74,
+        "DEF": 66,
+        "PHY": 68
+      },
+      "club": "COLORADO",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_COLORADO_29_MACKINNON",
+      "last_name": "MACKINNON",
+      "position": "C",
+      "base_ovr": 75,
+      "stats": {
+        "SKT": 74,
+        "SHT": 78,
+        "PAS": 80,
+        "HND": 79,
+        "DEF": 70,
+        "PHY": 75
+      },
+      "club": "COLORADO",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_COLORADO_88_NECAS",
+      "last_name": "NECAS",
+      "position": "RW",
+      "base_ovr": 72,
+      "stats": {
+        "SKT": 77,
+        "SHT": 78,
+        "PAS": 72,
+        "HND": 77,
+        "DEF": 69,
+        "PHY": 69
+      },
+      "club": "COLORADO",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_COLORADO_7_TOEWS",
+      "last_name": "TOEWS",
+      "position": "LD",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 66,
+        "SHT": 63,
+        "PAS": 69,
+        "HND": 67,
+        "DEF": 75,
+        "PHY": 70
+      },
+      "club": "COLORADO",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_COLORADO_8_MAKAR",
+      "last_name": "MAKAR",
+      "position": "RD",
+      "base_ovr": 75,
+      "stats": {
+        "SKT": 72,
+        "SHT": 76,
+        "PAS": 79,
+        "HND": 72,
+        "DEF": 81,
+        "PHY": 81
+      },
+      "club": "COLORADO",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_COLORADO_39_BLACKWOOD",
+      "last_name": "BLACKWOOD",
+      "position": "G",
+      "base_ovr": 70,
+      "stats": {
+        "SKT": 68,
+        "SHT": 56,
+        "PAS": 67,
+        "HND": 60,
+        "DEF": 78,
+        "PHY": 67
+      },
+      "club": "COLORADO",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_DALLAS_49_HRYCKOWIAN",
+      "last_name": "HRYCKOWIAN",
+      "position": "LW",
+      "base_ovr": 65,
+      "stats": {
+        "SKT": 70,
+        "SHT": 66,
+        "PAS": 64,
+        "HND": 69,
+        "DEF": 64,
+        "PHY": 61
+      },
+      "club": "DALLAS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_DALLAS_53_JOHNSTON",
+      "last_name": "JOHNSTON",
+      "position": "C",
+      "base_ovr": 72,
+      "stats": {
+        "SKT": 74,
+        "SHT": 70,
+        "PAS": 76,
+        "HND": 75,
+        "DEF": 68,
+        "PHY": 70
+      },
+      "club": "DALLAS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_DALLAS_96_RANTANEN",
+      "last_name": "RANTANEN",
+      "position": "RW",
+      "base_ovr": 74,
+      "stats": {
+        "SKT": 78,
+        "SHT": 81,
+        "PAS": 77,
+        "HND": 74,
+        "DEF": 68,
+        "PHY": 72
+      },
+      "club": "DALLAS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_DALLAS_55_HARLEY",
+      "last_name": "HARLEY",
+      "position": "LD",
+      "base_ovr": 71,
+      "stats": {
+        "SKT": 70,
+        "SHT": 70,
+        "PAS": 69,
+        "HND": 68,
+        "DEF": 77,
+        "PHY": 74
+      },
+      "club": "DALLAS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_DALLAS_4_HEISKANEN",
+      "last_name": "HEISKANEN",
+      "position": "RD",
+      "base_ovr": 73,
+      "stats": {
+        "SKT": 69,
+        "SHT": 73,
+        "PAS": 71,
+        "HND": 71,
+        "DEF": 76,
+        "PHY": 73
+      },
+      "club": "DALLAS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_DALLAS_1_DESMITH",
+      "last_name": "DESMITH",
+      "position": "G",
+      "base_ovr": 66,
+      "stats": {
+        "SKT": 63,
+        "SHT": 56,
+        "PAS": 57,
+        "HND": 57,
+        "DEF": 74,
+        "PHY": 66
+      },
+      "club": "DALLAS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_MINNESOTA_20_COLEMAN",
+      "last_name": "COLEMAN",
+      "position": "LW",
+      "base_ovr": 67,
+      "stats": {
+        "SKT": 71,
+        "SHT": 70,
+        "PAS": 69,
+        "HND": 69,
+        "DEF": 63,
+        "PHY": 66
+      },
+      "club": "MINNESOTA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_MINNESOTA_14_ERIKSSON_EK",
+      "last_name": "ERIKSSON EK",
+      "position": "C",
+      "base_ovr": 70,
+      "stats": {
+        "SKT": 69,
+        "SHT": 69,
+        "PAS": 72,
+        "HND": 70,
+        "DEF": 69,
+        "PHY": 68
+      },
+      "club": "MINNESOTA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_MINNESOTA_12_BOLDY",
+      "last_name": "BOLDY",
+      "position": "RW",
+      "base_ovr": 72,
+      "stats": {
+        "SKT": 75,
+        "SHT": 74,
+        "PAS": 69,
+        "HND": 74,
+        "DEF": 66,
+        "PHY": 68
+      },
+      "club": "MINNESOTA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_MINNESOTA_43_HUGHES",
+      "last_name": "HUGHES",
+      "position": "LD",
+      "base_ovr": 75,
+      "stats": {
+        "SKT": 72,
+        "SHT": 70,
+        "PAS": 78,
+        "HND": 73,
+        "DEF": 78,
+        "PHY": 76
+      },
+      "club": "MINNESOTA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_MINNESOTA_46_SPURGEON",
+      "last_name": "SPURGEON",
+      "position": "RD",
+      "base_ovr": 67,
+      "stats": {
+        "SKT": 63,
+        "SHT": 62,
+        "PAS": 66,
+        "HND": 64,
+        "DEF": 71,
+        "PHY": 72
+      },
+      "club": "MINNESOTA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_MINNESOTA_30_WALLSTEDT",
+      "last_name": "WALLSTEDT",
+      "position": "G",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 63,
+        "SHT": 57,
+        "PAS": 66,
+        "HND": 64,
+        "DEF": 77,
+        "PHY": 68
+      },
+      "club": "MINNESOTA",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_NASHVILLE_91_STAMKOS",
+      "last_name": "STAMKOS",
+      "position": "LW",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 75,
+        "SHT": 72,
+        "PAS": 72,
+        "HND": 73,
+        "DEF": 63,
+        "PHY": 65
+      },
+      "club": "NASHVILLE",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_NASHVILLE_90_O_REILLY",
+      "last_name": "O'REILLY",
+      "position": "C",
+      "base_ovr": 68,
+      "stats": {
+        "SKT": 71,
+        "SHT": 68,
+        "PAS": 75,
+        "HND": 72,
+        "DEF": 65,
+        "PHY": 68
+      },
+      "club": "NASHVILLE",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_NASHVILLE_14_KERFOOT",
+      "last_name": "KERFOOT",
+      "position": "RW",
+      "base_ovr": 65,
+      "stats": {
+        "SKT": 67,
+        "SHT": 66,
+        "PAS": 65,
+        "HND": 70,
+        "DEF": 61,
+        "PHY": 61
+      },
+      "club": "NASHVILLE",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_NASHVILLE_59_JOSI",
+      "last_name": "JOSI",
+      "position": "LD",
+      "base_ovr": 71,
+      "stats": {
+        "SKT": 67,
+        "SHT": 69,
+        "PAS": 75,
+        "HND": 67,
+        "DEF": 73,
+        "PHY": 74
+      },
+      "club": "NASHVILLE",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_NASHVILLE_41_HAGUE",
+      "last_name": "HAGUE",
+      "position": "RD",
+      "base_ovr": 66,
+      "stats": {
+        "SKT": 67,
+        "SHT": 63,
+        "PAS": 70,
+        "HND": 67,
+        "DEF": 74,
+        "PHY": 71
+      },
+      "club": "NASHVILLE",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_NASHVILLE_74_SAROS",
+      "last_name": "SAROS",
+      "position": "G",
+      "base_ovr": 70,
+      "stats": {
+        "SKT": 64,
+        "SHT": 57,
+        "PAS": 64,
+        "HND": 59,
+        "DEF": 75,
+        "PHY": 70
+      },
+      "club": "NASHVILLE",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_ST__LOUIS_81_HOLLOWAY",
+      "last_name": "HOLLOWAY",
+      "position": "LW",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 69,
+        "SHT": 70,
+        "PAS": 67,
+        "HND": 68,
+        "DEF": 68,
+        "PHY": 67
+      },
+      "club": "ST. LOUIS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_ST__LOUIS_18_THOMAS",
+      "last_name": "THOMAS",
+      "position": "C",
+      "base_ovr": 71,
+      "stats": {
+        "SKT": 74,
+        "SHT": 69,
+        "PAS": 76,
+        "HND": 74,
+        "DEF": 66,
+        "PHY": 68
+      },
+      "club": "ST. LOUIS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_ST__LOUIS_21_SNUGGERUD",
+      "last_name": "SNUGGERUD",
+      "position": "RW",
+      "base_ovr": 68,
+      "stats": {
+        "SKT": 69,
+        "SHT": 70,
+        "PAS": 68,
+        "HND": 73,
+        "DEF": 63,
+        "PHY": 70
+      },
+      "club": "ST. LOUIS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_ST__LOUIS_6_BROBERG",
+      "last_name": "BROBERG",
+      "position": "LD",
+      "base_ovr": 68,
+      "stats": {
+        "SKT": 70,
+        "SHT": 62,
+        "PAS": 71,
+        "HND": 67,
+        "DEF": 76,
+        "PHY": 72
+      },
+      "club": "ST. LOUIS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_ST__LOUIS_36_JIRICEK",
+      "last_name": "JIRICEK",
+      "position": "RD",
+      "base_ovr": 65,
+      "stats": {
+        "SKT": 65,
+        "SHT": 66,
+        "PAS": 65,
+        "HND": 63,
+        "DEF": 73,
+        "PHY": 70
+      },
+      "club": "ST. LOUIS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_ST__LOUIS_50_BINNINGTON",
+      "last_name": "BINNINGTON",
+      "position": "G",
+      "base_ovr": 68,
+      "stats": {
+        "SKT": 62,
+        "SHT": 55,
+        "PAS": 62,
+        "HND": 63,
+        "DEF": 74,
+        "PHY": 71
+      },
+      "club": "ST. LOUIS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_UTAH_9_KELLER",
+      "last_name": "KELLER",
+      "position": "LW",
+      "base_ovr": 71,
+      "stats": {
+        "SKT": 73,
+        "SHT": 73,
+        "PAS": 71,
+        "HND": 71,
+        "DEF": 68,
+        "PHY": 67
+      },
+      "club": "UTAH",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_UTAH_8_SCHMALTZ",
+      "last_name": "SCHMALTZ",
+      "position": "C",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 69,
+        "SHT": 67,
+        "PAS": 74,
+        "HND": 71,
+        "DEF": 70,
+        "PHY": 65
+      },
+      "club": "UTAH",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_UTAH_16_TROCHECK",
+      "last_name": "TROCHECK",
+      "position": "RW",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 70,
+        "SHT": 71,
+        "PAS": 66,
+        "HND": 72,
+        "DEF": 66,
+        "PHY": 65
+      },
+      "club": "UTAH",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_UTAH_98_SERGACHEV",
+      "last_name": "SERGACHEV",
+      "position": "LD",
+      "base_ovr": 71,
+      "stats": {
+        "SKT": 69,
+        "SHT": 71,
+        "PAS": 75,
+        "HND": 68,
+        "DEF": 74,
+        "PHY": 75
+      },
+      "club": "UTAH",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_UTAH_52_WEEGAR",
+      "last_name": "WEEGAR",
+      "position": "RD",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 70,
+        "SHT": 66,
+        "PAS": 72,
+        "HND": 69,
+        "DEF": 72,
+        "PHY": 69
+      },
+      "club": "UTAH",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_UTAH_70_VEJMELKA",
+      "last_name": "VEJMELKA",
+      "position": "G",
+      "base_ovr": 68,
+      "stats": {
+        "SKT": 61,
+        "SHT": 53,
+        "PAS": 63,
+        "HND": 60,
+        "DEF": 74,
+        "PHY": 65
+      },
+      "club": "UTAH",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_WINNIPEG_81_CONNOR",
+      "last_name": "CONNOR",
+      "position": "LW",
+      "base_ovr": 73,
+      "stats": {
+        "SKT": 75,
+        "SHT": 76,
+        "PAS": 72,
+        "HND": 74,
+        "DEF": 72,
+        "PHY": 72
+      },
+      "club": "WINNIPEG",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_WINNIPEG_55_SCHEIFELE",
+      "last_name": "SCHEIFELE",
+      "position": "C",
+      "base_ovr": 71,
+      "stats": {
+        "SKT": 70,
+        "SHT": 73,
+        "PAS": 78,
+        "HND": 74,
+        "DEF": 66,
+        "PHY": 71
+      },
+      "club": "WINNIPEG",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_WINNIPEG_91_PERFETTI",
+      "last_name": "PERFETTI",
+      "position": "RW",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 73,
+        "SHT": 70,
+        "PAS": 69,
+        "HND": 71,
+        "DEF": 64,
+        "PHY": 71
+      },
+      "club": "WINNIPEG",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_WINNIPEG_44_MORRISSEY",
+      "last_name": "MORRISSEY",
+      "position": "LD",
+      "base_ovr": 71,
+      "stats": {
+        "SKT": 71,
+        "SHT": 65,
+        "PAS": 73,
+        "HND": 72,
+        "DEF": 78,
+        "PHY": 72
+      },
+      "club": "WINNIPEG",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_WINNIPEG_2_DEMELO",
+      "last_name": "DEMELO",
+      "position": "RD",
+      "base_ovr": 67,
+      "stats": {
+        "SKT": 64,
+        "SHT": 68,
+        "PAS": 65,
+        "HND": 66,
+        "DEF": 71,
+        "PHY": 73
+      },
+      "club": "WINNIPEG",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_WINNIPEG_74_SKINNER",
+      "last_name": "SKINNER",
+      "position": "G",
+      "base_ovr": 67,
+      "stats": {
+        "SKT": 62,
+        "SHT": 55,
+        "PAS": 63,
+        "HND": 62,
+        "DEF": 76,
+        "PHY": 65
+      },
+      "club": "WINNIPEG",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_ANAHEIM_18_GREER",
+      "last_name": "GREER",
+      "position": "LW",
+      "base_ovr": 65,
+      "stats": {
+        "SKT": 67,
+        "SHT": 68,
+        "PAS": 62,
+        "HND": 69,
+        "DEF": 60,
+        "PHY": 65
+      },
+      "club": "ANAHEIM",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_ANAHEIM_91_CARLSSON",
+      "last_name": "CARLSSON",
+      "position": "C",
+      "base_ovr": 71,
+      "stats": {
+        "SKT": 72,
+        "SHT": 70,
+        "PAS": 72,
+        "HND": 74,
+        "DEF": 71,
+        "PHY": 69
+      },
+      "club": "ANAHEIM",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_ANAHEIM_61_GAUTHIER",
+      "last_name": "GAUTHIER",
+      "position": "RW",
+      "base_ovr": 71,
+      "stats": {
+        "SKT": 74,
+        "SHT": 78,
+        "PAS": 71,
+        "HND": 70,
+        "DEF": 69,
+        "PHY": 73
+      },
+      "club": "ANAHEIM",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_ANAHEIM_2_LACOMBE",
+      "last_name": "LACOMBE",
+      "position": "LD",
+      "base_ovr": 68,
+      "stats": {
+        "SKT": 65,
+        "SHT": 67,
+        "PAS": 69,
+        "HND": 66,
+        "DEF": 76,
+        "PHY": 74
+      },
+      "club": "ANAHEIM",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_ANAHEIM_67_LUNEAU",
+      "last_name": "LUNEAU",
+      "position": "RD",
+      "base_ovr": 65,
+      "stats": {
+        "SKT": 66,
+        "SHT": 64,
+        "PAS": 69,
+        "HND": 61,
+        "DEF": 69,
+        "PHY": 69
+      },
+      "club": "ANAHEIM",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_ANAHEIM_1_DOSTAL",
+      "last_name": "DOSTAL",
+      "position": "G",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 63,
+        "SHT": 54,
+        "PAS": 66,
+        "HND": 59,
+        "DEF": 74,
+        "PHY": 71
+      },
+      "club": "ANAHEIM",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_CALGARY_92_GRIDIN",
+      "last_name": "GRIDIN",
+      "position": "LW",
+      "base_ovr": 65,
+      "stats": {
+        "SKT": 71,
+        "SHT": 66,
+        "PAS": 66,
+        "HND": 70,
+        "DEF": 62,
+        "PHY": 61
+      },
+      "club": "CALGARY",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_CALGARY_16_FROST",
+      "last_name": "FROST",
+      "position": "C",
+      "base_ovr": 67,
+      "stats": {
+        "SKT": 68,
+        "SHT": 68,
+        "PAS": 68,
+        "HND": 68,
+        "DEF": 67,
+        "PHY": 63
+      },
+      "club": "CALGARY",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_CALGARY_27_CORONATO",
+      "last_name": "CORONATO",
+      "position": "RW",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 75,
+        "SHT": 71,
+        "PAS": 70,
+        "HND": 68,
+        "DEF": 65,
+        "PHY": 70
+      },
+      "club": "CALGARY",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_CALGARY_7_BAHL",
+      "last_name": "BAHL",
+      "position": "LD",
+      "base_ovr": 67,
+      "stats": {
+        "SKT": 64,
+        "SHT": 66,
+        "PAS": 67,
+        "HND": 67,
+        "DEF": 75,
+        "PHY": 69
+      },
+      "club": "CALGARY",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_CALGARY_28_WHITECLOUD",
+      "last_name": "WHITECLOUD",
+      "position": "RD",
+      "base_ovr": 66,
+      "stats": {
+        "SKT": 67,
+        "SHT": 63,
+        "PAS": 65,
+        "HND": 61,
+        "DEF": 69,
+        "PHY": 72
+      },
+      "club": "CALGARY",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_CALGARY_1_COOLEY",
+      "last_name": "COOLEY",
+      "position": "G",
+      "base_ovr": 66,
+      "stats": {
+        "SKT": 62,
+        "SHT": 52,
+        "PAS": 58,
+        "HND": 55,
+        "DEF": 72,
+        "PHY": 66
+      },
+      "club": "CALGARY",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_EDMONTON_92_PODKOLZIN",
+      "last_name": "PODKOLZIN",
+      "position": "LW",
+      "base_ovr": 66,
+      "stats": {
+        "SKT": 71,
+        "SHT": 69,
+        "PAS": 69,
+        "HND": 70,
+        "DEF": 62,
+        "PHY": 62
+      },
+      "club": "EDMONTON",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_EDMONTON_97_MCDAVID",
+      "last_name": "MCDAVID",
+      "position": "C",
+      "base_ovr": 75,
+      "stats": {
+        "SKT": 78,
+        "SHT": 78,
+        "PAS": 76,
+        "HND": 80,
+        "DEF": 72,
+        "PHY": 70
+      },
+      "club": "EDMONTON",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_EDMONTON_29_DRAISAITL",
+      "last_name": "DRAISAITL",
+      "position": "RW",
+      "base_ovr": 75,
+      "stats": {
+        "SKT": 81,
+        "SHT": 76,
+        "PAS": 78,
+        "HND": 76,
+        "DEF": 69,
+        "PHY": 73
+      },
+      "club": "EDMONTON",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_EDMONTON_14_EKHOLM",
+      "last_name": "EKHOLM",
+      "position": "LD",
+      "base_ovr": 68,
+      "stats": {
+        "SKT": 69,
+        "SHT": 67,
+        "PAS": 71,
+        "HND": 66,
+        "DEF": 76,
+        "PHY": 73
+      },
+      "club": "EDMONTON",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_EDMONTON_2_BOUCHARD",
+      "last_name": "BOUCHARD",
+      "position": "RD",
+      "base_ovr": 71,
+      "stats": {
+        "SKT": 73,
+        "SHT": 67,
+        "PAS": 71,
+        "HND": 67,
+        "DEF": 75,
+        "PHY": 75
+      },
+      "club": "EDMONTON",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_EDMONTON_27_LEVI",
+      "last_name": "LEVI",
+      "position": "G",
+      "base_ovr": 66,
+      "stats": {
+        "SKT": 59,
+        "SHT": 52,
+        "PAS": 63,
+        "HND": 60,
+        "DEF": 71,
+        "PHY": 67
+      },
+      "club": "EDMONTON",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_LOS_ANGELES_10_PANARIN",
+      "last_name": "PANARIN",
+      "position": "LW",
+      "base_ovr": 72,
+      "stats": {
+        "SKT": 75,
+        "SHT": 75,
+        "PAS": 70,
+        "HND": 75,
+        "DEF": 65,
+        "PHY": 73
+      },
+      "club": "LOS ANGELES",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_LOS_ANGELES_55_BYFIELD",
+      "last_name": "BYFIELD",
+      "position": "C",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 67,
+        "SHT": 67,
+        "PAS": 70,
+        "HND": 72,
+        "DEF": 66,
+        "PHY": 69
+      },
+      "club": "LOS ANGELES",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_LOS_ANGELES_9_KEMPE",
+      "last_name": "KEMPE",
+      "position": "RW",
+      "base_ovr": 71,
+      "stats": {
+        "SKT": 72,
+        "SHT": 73,
+        "PAS": 70,
+        "HND": 73,
+        "DEF": 68,
+        "PHY": 71
+      },
+      "club": "LOS ANGELES",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_LOS_ANGELES_2_DUMOULIN",
+      "last_name": "DUMOULIN",
+      "position": "LD",
+      "base_ovr": 66,
+      "stats": {
+        "SKT": 65,
+        "SHT": 60,
+        "PAS": 70,
+        "HND": 67,
+        "DEF": 70,
+        "PHY": 67
+      },
+      "club": "LOS ANGELES",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_LOS_ANGELES_8_DOUGHTY",
+      "last_name": "DOUGHTY",
+      "position": "RD",
+      "base_ovr": 68,
+      "stats": {
+        "SKT": 64,
+        "SHT": 67,
+        "PAS": 71,
+        "HND": 63,
+        "DEF": 76,
+        "PHY": 71
+      },
+      "club": "LOS ANGELES",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_LOS_ANGELES_35_KUEMPER",
+      "last_name": "KUEMPER",
+      "position": "G",
+      "base_ovr": 70,
+      "stats": {
+        "SKT": 66,
+        "SHT": 59,
+        "PAS": 65,
+        "HND": 63,
+        "DEF": 76,
+        "PHY": 71
+      },
+      "club": "LOS ANGELES",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_SAN_JOSE_27_MARCHMENT",
+      "last_name": "MARCHMENT",
+      "position": "LW",
+      "base_ovr": 67,
+      "stats": {
+        "SKT": 72,
+        "SHT": 72,
+        "PAS": 70,
+        "HND": 68,
+        "DEF": 65,
+        "PHY": 68
+      },
+      "club": "SAN JOSE",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_SAN_JOSE_71_CELEBRINI",
+      "last_name": "CELEBRINI",
+      "position": "C",
+      "base_ovr": 74,
+      "stats": {
+        "SKT": 72,
+        "SHT": 74,
+        "PAS": 81,
+        "HND": 80,
+        "DEF": 70,
+        "PHY": 71
+      },
+      "club": "SAN JOSE",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_SAN_JOSE_2_SMITH",
+      "last_name": "SMITH",
+      "position": "RW",
+      "base_ovr": 70,
+      "stats": {
+        "SKT": 72,
+        "SHT": 73,
+        "PAS": 68,
+        "HND": 70,
+        "DEF": 64,
+        "PHY": 66
+      },
+      "club": "SAN JOSE",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_SAN_JOSE_25_NURSE",
+      "last_name": "NURSE",
+      "position": "LD",
+      "base_ovr": 67,
+      "stats": {
+        "SKT": 68,
+        "SHT": 65,
+        "PAS": 70,
+        "HND": 67,
+        "DEF": 72,
+        "PHY": 73
+      },
+      "club": "SAN JOSE",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_SAN_JOSE_7_KESSELRING",
+      "last_name": "KESSELRING",
+      "position": "RD",
+      "base_ovr": 66,
+      "stats": {
+        "SKT": 62,
+        "SHT": 62,
+        "PAS": 64,
+        "HND": 65,
+        "DEF": 74,
+        "PHY": 68
+      },
+      "club": "SAN JOSE",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_SAN_JOSE_30_ASKAROV",
+      "last_name": "ASKAROV",
+      "position": "G",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 62,
+        "SHT": 59,
+        "PAS": 66,
+        "HND": 60,
+        "DEF": 76,
+        "PHY": 68
+      },
+      "club": "SAN JOSE",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_SEATTLE_19_MCCANN",
+      "last_name": "MCCANN",
+      "position": "LW",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 71,
+        "SHT": 76,
+        "PAS": 71,
+        "HND": 68,
+        "DEF": 67,
+        "PHY": 71
+      },
+      "club": "SEATTLE",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_SEATTLE_10_BENIERS",
+      "last_name": "BENIERS",
+      "position": "C",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 70,
+        "SHT": 72,
+        "PAS": 76,
+        "HND": 73,
+        "DEF": 66,
+        "PHY": 63
+      },
+      "club": "SEATTLE",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_SEATTLE_84_KAKKO",
+      "last_name": "KAKKO",
+      "position": "RW",
+      "base_ovr": 67,
+      "stats": {
+        "SKT": 67,
+        "SHT": 71,
+        "PAS": 69,
+        "HND": 69,
+        "DEF": 60,
+        "PHY": 63
+      },
+      "club": "SEATTLE",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_SEATTLE_29_DUNN",
+      "last_name": "DUNN",
+      "position": "LD",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 65,
+        "SHT": 69,
+        "PAS": 72,
+        "HND": 70,
+        "DEF": 77,
+        "PHY": 70
+      },
+      "club": "SEATTLE",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_SEATTLE_6_LARSSON",
+      "last_name": "LARSSON",
+      "position": "RD",
+      "base_ovr": 67,
+      "stats": {
+        "SKT": 68,
+        "SHT": 65,
+        "PAS": 71,
+        "HND": 68,
+        "DEF": 71,
+        "PHY": 68
+      },
+      "club": "SEATTLE",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_SEATTLE_35_DACCORD",
+      "last_name": "DACCORD",
+      "position": "G",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 66,
+        "SHT": 58,
+        "PAS": 62,
+        "HND": 63,
+        "DEF": 78,
+        "PHY": 70
+      },
+      "club": "SEATTLE",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_VANCOUVER_74_DEBRUSK",
+      "last_name": "DEBRUSK",
+      "position": "LW",
+      "base_ovr": 68,
+      "stats": {
+        "SKT": 73,
+        "SHT": 71,
+        "PAS": 68,
+        "HND": 73,
+        "DEF": 61,
+        "PHY": 64
+      },
+      "club": "VANCOUVER",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_VANCOUVER_40_PETTERSSON",
+      "last_name": "PETTERSSON",
+      "position": "C",
+      "base_ovr": 70,
+      "stats": {
+        "SKT": 72,
+        "SHT": 70,
+        "PAS": 77,
+        "HND": 70,
+        "DEF": 69,
+        "PHY": 66
+      },
+      "club": "VANCOUVER",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_VANCOUVER_94_KARLSSON",
+      "last_name": "KARLSSON",
+      "position": "RW",
+      "base_ovr": 66,
+      "stats": {
+        "SKT": 70,
+        "SHT": 73,
+        "PAS": 68,
+        "HND": 66,
+        "DEF": 60,
+        "PHY": 67
+      },
+      "club": "VANCOUVER",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_VANCOUVER_8_BUIUM",
+      "last_name": "BUIUM",
+      "position": "LD",
+      "base_ovr": 68,
+      "stats": {
+        "SKT": 68,
+        "SHT": 68,
+        "PAS": 66,
+        "HND": 63,
+        "DEF": 74,
+        "PHY": 74
+      },
+      "club": "VANCOUVER",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_VANCOUVER_17_HRONEK",
+      "last_name": "HRONEK",
+      "position": "RD",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 66,
+        "SHT": 66,
+        "PAS": 73,
+        "HND": 65,
+        "DEF": 76,
+        "PHY": 70
+      },
+      "club": "VANCOUVER",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_VANCOUVER_31_MERILAINEN",
+      "last_name": "MERILAINEN",
+      "position": "G",
+      "base_ovr": 66,
+      "stats": {
+        "SKT": 62,
+        "SHT": 53,
+        "PAS": 59,
+        "HND": 55,
+        "DEF": 73,
+        "PHY": 68
+      },
+      "club": "VANCOUVER",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_VEGAS_49_BARBASHEV",
+      "last_name": "BARBASHEV",
+      "position": "LW",
+      "base_ovr": 69,
+      "stats": {
+        "SKT": 71,
+        "SHT": 71,
+        "PAS": 66,
+        "HND": 69,
+        "DEF": 67,
+        "PHY": 69
+      },
+      "club": "VEGAS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_VEGAS_9_EICHEL",
+      "last_name": "EICHEL",
+      "position": "C",
+      "base_ovr": 74,
+      "stats": {
+        "SKT": 77,
+        "SHT": 74,
+        "PAS": 81,
+        "HND": 75,
+        "DEF": 73,
+        "PHY": 69
+      },
+      "club": "VEGAS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_VEGAS_61_STONE",
+      "last_name": "STONE",
+      "position": "RW",
+      "base_ovr": 70,
+      "stats": {
+        "SKT": 71,
+        "SHT": 72,
+        "PAS": 68,
+        "HND": 69,
+        "DEF": 68,
+        "PHY": 69
+      },
+      "club": "VEGAS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_VEGAS_3_MCNABB",
+      "last_name": "MCNABB",
+      "position": "LD",
+      "base_ovr": 67,
+      "stats": {
+        "SKT": 67,
+        "SHT": 63,
+        "PAS": 68,
+        "HND": 62,
+        "DEF": 70,
+        "PHY": 67
+      },
+      "club": "VEGAS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_VEGAS_27_THEODORE",
+      "last_name": "THEODORE",
+      "position": "RD",
+      "base_ovr": 71,
+      "stats": {
+        "SKT": 71,
+        "SHT": 71,
+        "PAS": 72,
+        "HND": 69,
+        "DEF": 79,
+        "PHY": 76
+      },
+      "club": "VEGAS",
+      "league": "NHL",
+      "collection": "default"
+    },
+    {
+      "id": "default:NHL_VEGAS_79_HART",
+      "last_name": "HART",
+      "position": "G",
+      "base_ovr": 68,
+      "stats": {
+        "SKT": 62,
+        "SHT": 59,
+        "PAS": 65,
+        "HND": 57,
+        "DEF": 78,
+        "PHY": 68
+      },
+      "club": "VEGAS",
+      "league": "NHL",
+      "collection": "default"
+    }
+  ]
+}

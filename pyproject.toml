@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "faceoff-hockey"
+version = "1.0.0"
+requires-python = ">=3.12"
+
+[project.optional-dependencies]
+bot = ["aiogram==3.31.0"]
+dev = ["pytest>=8", "ruff>=0.16"]
+
+[project.scripts]
+hockey-sim = "hockey_bot.sim.__main__:main"
+
+[tool.setuptools.package-data]
+"hockey_bot.sim" = ["cards.json"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+markers = ["slow: extended simulation"]
+
+[tool.ruff]
+line-length = 100
